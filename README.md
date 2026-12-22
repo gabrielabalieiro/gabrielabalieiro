@@ -12,12 +12,11 @@ Estou sempre buscando aprender coisas novas, desenvolver projetos e transformar 
  
 #
 
-<img align="right" alt="Cyberpunk Edgerunners" height="190px" src="./src/edgerunners.png">
+<img align="right" alt="Ducks" height="190px" src="./src/ducks.jpg"/>
 
 <h3 align="left">Connect with me!</h3>
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:paulorobertodequeirozjr@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/paulopontodev/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/gabriela-balieiro-03a1b22b9)
 
 
 <h3 align="left">My Stack ~</h3>
