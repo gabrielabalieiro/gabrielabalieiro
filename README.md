@@ -81,6 +81,24 @@ Estou sempre buscando aprender coisas novas, desenvolver projetos e transformar 
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg"
 />
+
+<img
+    align="left"
+    alt="SupaBase"
+    title="SupaBase"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg"
+/>
+
+<img
+    align="left"
+    alt="ViteJS"
+    title="ViteJS"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg"
+/>
 <br/>
 <br/>
 
